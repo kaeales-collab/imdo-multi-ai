@@ -1,7 +1,7 @@
 {
   "name": "imdo-multi-ai",
   "displayName": "im.do Multi-AI",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Bring in another AI or agent only when it clearly makes the result better, choose it by a small test, and check what comes back before you rely on it.",
   "author": {
     "name": "im.do",

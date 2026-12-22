@@ -69,6 +69,10 @@ Designed for Claude Pro and above. Browser use and scheduled tasks depend on you
 - **Claude can't open the other AI.** Ask for the prompt and paste it there yourself, then paste the answer back.
 - **It picked an AI you don't want.** Say which ones to use or avoid.
 
+## Limits
+
+It uses more tokens. Trying several AIs and checking their answers adds to your Claude usage. We haven't measured how much. That is why small jobs stay with Claude alone, and Claude tells you before a job that will use a lot.
+
 ## Data
 
 The plugin contains only instructions. It has no server, scripts or tracking, and collects nothing itself. When you agree to use another AI, the text of that task goes to that service under its own terms. The skill tells Claude not to send personal or company information without your permission, and never to a free AI. See [PRIVACY.md](PRIVACY.md).
