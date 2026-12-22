@@ -1,11 +1,22 @@
 {
   "name": "imdo-multi-ai",
   "displayName": "im.do Multi-AI",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Decide when a second AI or agent is worth using, pick one from current rankings (free first), and keep every borrowed fact checked before you rely on it.",
-  "author": { "name": "im.do", "url": "https://im-do.com" },
+  "author": {
+    "name": "im.do",
+    "url": "https://im-do.com"
+  },
   "homepage": "https://github.com/kaeales-collab/imdo-multi-ai",
   "repository": "https://github.com/kaeales-collab/imdo-multi-ai",
   "license": "MIT",
-  "keywords": ["multi-ai", "agents", "research", "workflow"]
+  "keywords": [
+    "multi-ai",
+    "agents",
+    "research",
+    "workflow"
+  ],
+  "privacyPolicyUrl": "https://github.com/kaeales-collab/imdo-multi-ai/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/kaeales-collab/imdo-multi-ai/issues",
+  "documentationUrl": "https://github.com/kaeales-collab/imdo-multi-ai#readme"
 }

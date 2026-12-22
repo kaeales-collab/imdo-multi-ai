@@ -9,7 +9,7 @@ Using more AIs isn't always better. This skill suggests a method in three lines,
 - **Suggests before it starts.** Goal, method and reason in three lines.
 - **Picks AIs at the time of use.** No built-in list to go stale. It looks up current rankings, and uses AIs you already pay for, then free ones.
 - **Keeps facts honest.** Anything another AI says is a hint until checked against the original source.
-- **Fits you.** Three short questions on first use, all optional.
+- **Fits you.** Three short questions on first use, all optional. You get a short settings block to paste into later chats; nothing is saved for you.
 
 ## Examples
 
@@ -30,9 +30,19 @@ claude plugin install imdo-multi-ai@imdo
 
 Designed for Claude Pro and above. Browser use and scheduled tasks depend on your plan.
 
+## Troubleshooting
+
+- **The skill doesn't start.** Name it: "Use im.do Multi-AI for this."
+- **Claude can't open the other AI.** Ask for the prompt and paste it there yourself, then paste the answer back.
+- **It picked an AI you don't want.** Say which ones to use or avoid.
+
 ## Data
 
-The plugin contains only instructions. It has no server, scripts or tracking, and collects nothing itself. When you agree to use another AI, the text of that task goes to that service under its own terms. The skill tells Claude not to send personal or company information without your permission, and never to a free AI.
+The plugin contains only instructions. It has no server, scripts or tracking, and collects nothing itself. When you agree to use another AI, the text of that task goes to that service under its own terms. The skill tells Claude not to send personal or company information without your permission, and never to a free AI. See [PRIVACY.md](PRIVACY.md).
+
+## Support and security reports
+
+Open an issue at https://github.com/kaeales-collab/imdo-multi-ai/issues. For a security problem, leave out sensitive details and ask for a private channel.
 
 ## License
 
