@@ -44,6 +44,10 @@ The plugin contains only instructions. It has no server, scripts or tracking, an
 
 Open an issue at https://github.com/kaeales-collab/imdo-multi-ai/issues. For a security problem, leave out sensitive details and ask for a private channel.
 
+## Disclaimer
+
+AI can make mistakes. Check the results before you use them; you are responsible for how you use them. This is an independent plugin made by im.do. It is not endorsed by or affiliated with Anthropic.
+
 ## License
 
 MIT
