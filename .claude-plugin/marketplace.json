@@ -1,0 +1,8 @@
+{
+  "name": "imdo",
+  "description": "Skills for working with more than one AI without losing track of what is true.",
+  "owner": { "name": "im.do" },
+  "plugins": [
+    { "name": "imdo-multi-ai", "source": "./", "description": "Decide when a second AI is worth using, pick one free-first, and check what it returns." }
+  ]
+}
