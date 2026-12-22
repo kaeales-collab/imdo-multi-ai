@@ -33,7 +33,7 @@ We also tried using Gemini for a plain web search of new winter drinks. Four of 
 - **Suggests before it starts.** Goal, method and reason in three lines.
 - **Lets results decide.** No built-in list to go stale. When it isn't clear who is best, two or three AIs or agents get the same small item, and the winner gets the job.
 - **Ready for change.** AIs and agents are treated the same way. They get a goal and limits, not step-by-step instructions, and are tested again when their abilities change.
-- **Keeps facts honest.** Anything another AI says is a hint until checked against the original source.
+- **Keeps facts honest.** Anything another AI says is a hint until checked against the original source, and saved results are opened again to make sure they are really there.
 - **Fits you.** Three short questions on first use, all optional. You get a short settings block to paste into later chats; nothing is saved for you.
 
 ## Examples
@@ -55,6 +55,13 @@ claude plugin install imdo-multi-ai@imdo
 ```
 
 Designed for Claude Pro and above. Browser use and scheduled tasks depend on your plan.
+
+## First use
+
+1. After installing, open a new chat.
+2. Ask for what you want in plain words, such as "What do YouTube reviews say about this vacuum? Leave out the ads."
+3. Claude shows the goal, method and reason in three lines. If anything would go to another AI, it asks first.
+4. You get the result. Anything that couldn't be checked is listed separately.
 
 ## Troubleshooting
 
