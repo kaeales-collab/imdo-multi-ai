@@ -2,9 +2,13 @@
 
 [한국어](README.ko.md)
 
-**Use another AI only for what it alone can do.**
+**Use another AI only when something clearly gets better.**
 
-Each AI company has something the others don't, often its own platform. One can read videos on its video site, another knows its own social network. This skill helps Claude spot that part of your task, hand over only that part, and check what comes back. Everything else stays with Claude. Mixing AIs for its own sake just adds work.
+- **Only it can do it.** For example, reading videos on its own platform.
+- **It does it better.** Shown by a small test, not by its own claims.
+- **You need a different option.** A new angle for ideas and reviews.
+
+If none of these fits, Claude does the work. Mixing AIs for its own sake just adds checking.
 
 ## A real run
 
@@ -27,7 +31,8 @@ We also tried using Gemini for a plain web search of new winter drinks. Four of 
 ## What it does
 
 - **Suggests before it starts.** Goal, method and reason in three lines.
-- **Finds the right AI at the time of use.** No built-in list to go stale. It looks for the AI that can do the missing part, and prefers ones you already pay for, then free ones.
+- **Lets results decide.** No built-in list to go stale. When it isn't clear who is best, two or three AIs or agents get the same small item, and the winner gets the job.
+- **Ready for change.** AIs and agents are treated the same way. They get a goal and limits, not step-by-step instructions, and are tested again when their abilities change.
 - **Keeps facts honest.** Anything another AI says is a hint until checked against the original source.
 - **Fits you.** Three short questions on first use, all optional. You get a short settings block to paste into later chats; nothing is saved for you.
 

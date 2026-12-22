@@ -1,8 +1,8 @@
 {
   "name": "imdo-multi-ai",
   "displayName": "im.do Multi-AI",
-  "version": "0.2.0",
-  "description": "Bring in another AI only for what it alone can do, such as reading its own video or social platform, and check what comes back before you rely on it.",
+  "version": "0.3.0",
+  "description": "Bring in another AI or agent only when it clearly makes the result better, choose it by a small test, and check what comes back before you rely on it.",
   "author": {
     "name": "im.do",
     "url": "https://im-do.com"
