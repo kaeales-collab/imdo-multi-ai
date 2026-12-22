@@ -1,8 +1,30 @@
 # im.do Multi-AI
 
+[한국어](README.ko.md)
+
 A small skill that helps Claude decide **when a second AI is worth using**, pick one, and check what comes back.
 
 Using more AIs isn't always better. This skill suggests a method in three lines, warns you when one AI is enough, and leaves decisions to you.
+
+## A real run
+
+On 22 December 2026 we asked for two new winter drinks (November to December) from each of five Korean coffee chains.
+
+> **Goal:** a table of 10 new drinks with price and launch date
+> **Method:** Gemini (free) searches widely, Claude checks every row
+> **Why:** easy to split, and every row can be checked
+
+Gemini returned all 10 rows. Claude then compared them with other published sources:
+
+| Check | Rows | What happened |
+|---|---|---|
+| Held up | 6 | Kept |
+| Date needed fixing | 1 | Dec 10 was the franchise date; company-run stores started Nov 26 |
+| Didn't fit the request | 3 | Two were returning drinks, not new. One launched on Oct 31, before the period |
+
+Only two of the remaining prices could be confirmed, one of them from a single store's menu. The rest were left blank instead of guessed.
+
+**Without the check, 4 of 10 rows would have been wrong or off-target.** This is one small test, not a benchmark.
 
 ## What it does
 
@@ -13,7 +35,7 @@ Using more AIs isn't always better. This skill suggests a method in three lines,
 
 ## Examples
 
-- "Collect the winter menus and prices of 20 cafes near me."
+- "Collect the new winter drinks of five coffee chains, with prices and sources."
 - "Which agent should I use to track these prices every week?"
 - "Have two AIs review this plan without seeing each other's answers."
 
