@@ -1,8 +1,8 @@
 {
   "name": "imdo-multi-ai",
   "displayName": "im.do Multi-AI",
-  "version": "0.1.3",
-  "description": "Decide when a second AI or agent is worth using, pick one from current rankings (free first), and keep every borrowed fact checked before you rely on it.",
+  "version": "0.2.0",
+  "description": "Bring in another AI only for what it alone can do, such as reading its own video or social platform, and check what comes back before you rely on it.",
   "author": {
     "name": "im.do",
     "url": "https://im-do.com"

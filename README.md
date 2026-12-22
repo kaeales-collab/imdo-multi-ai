@@ -2,40 +2,39 @@
 
 [한국어](README.ko.md)
 
-A small skill that helps Claude decide **when a second AI is worth using**, pick one, and check what comes back.
+**Use another AI only for what it alone can do.**
 
-Using more AIs isn't always better. This skill suggests a method in three lines, warns you when one AI is enough, and leaves decisions to you.
+Each AI company has something the others don't, often its own platform. One can read videos on its video site, another knows its own social network. This skill helps Claude spot that part of your task, hand over only that part, and check what comes back. Everything else stays with Claude. Mixing AIs for its own sake just adds work.
 
 ## A real run
 
-On 22 December 2026 we asked for two new winter drinks (November to December) from each of five Korean coffee chains.
+On 22 December 2026 we asked what people say in YouTube reviews of a new red ginseng drink at a Korean coffee chain. Claude can't watch videos. Gemini can read YouTube.
 
-> **Goal:** a table of 10 new drinks with price and launch date
-> **Method:** Gemini (free) searches widely, Claude checks every row
-> **Why:** easy to split, and every row can be checked
+> **Goal:** three first-hand video reviews, each with a one-line verdict and the time it was said
+> **Method:** Gemini (free) reads the videos, Claude checks each one
+> **Why:** only the video part needs another AI
 
-Gemini returned all 10 rows. Claude then compared them with other published sources:
-
-| Check | Rows | What happened |
+| | Gemini said | Claude's check |
 |---|---|---|
-| Held up | 6 | Kept |
-| Date needed fixing | 1 | Dec 10 was the franchise date; company-run stores started Nov 26 |
-| Didn't fit the request | 3 | Two were returning drinks, not new. One launched on Oct 31, before the period |
+| Video 1 | Too sweet, and pricey at 4,500 won | Matches the video's description and the receipt on screen |
+| Video 2 | Bittersweet, goes well with hot fish cake soup | Taste matches the on-screen text, but **the video is a paid ad**. Gemini didn't say so |
+| Video 3 | Left blank | Not found, so it stayed blank |
 
-Only two of the remaining prices could be confirmed, one of them from a single store's menu. The rest were left blank instead of guessed.
+So there was one independent review, not three. This is one small test, not a benchmark.
 
-**Without the check, 4 of 10 rows would have been wrong or off-target.** This is one small test, not a benchmark.
+We also tried using Gemini for a plain web search of new winter drinks. Four of its 10 rows needed fixing or didn't fit the request, and Claude could have done that search itself. That is the kind of mixing this skill avoids.
 
 ## What it does
 
 - **Suggests before it starts.** Goal, method and reason in three lines.
-- **Picks AIs at the time of use.** No built-in list to go stale. It looks up current rankings, and uses AIs you already pay for, then free ones.
+- **Finds the right AI at the time of use.** No built-in list to go stale. It looks for the AI that can do the missing part, and prefers ones you already pay for, then free ones.
 - **Keeps facts honest.** Anything another AI says is a hint until checked against the original source.
 - **Fits you.** Three short questions on first use, all optional. You get a short settings block to paste into later chats; nothing is saved for you.
 
 ## Examples
 
-- "Collect the new winter drinks of five coffee chains, with prices and sources."
+- "What do YouTube reviews say about this vacuum? Leave out the ads."
+- "How are people on social media reacting to this product launch?"
 - "Which agent should I use to track these prices every week?"
 - "Have two AIs review this plan without seeing each other's answers."
 

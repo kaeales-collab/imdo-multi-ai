@@ -1,11 +1,19 @@
 ---
 name: imdo-multi-ai
-description: Plan and run work that may benefit from more than one AI or agent. Use when the user wants several AIs to collect, generate, compare or review something, asks which AI or agent to use for a job, or wants a large or repeating collection task handed off.
+description: Bring in another AI or agent only for what it alone can reach or do, such as the content of its own video, social or search platform. Use when a task needs something Claude cannot reach, when the user asks which AI or agent to use, or when they want several AIs to work on something.
 ---
 
 # Multi-AI Work
 
 Claude leads. Any method is fine if it serves the goal; only the guardrails are fixed. Reply in the user's language. If no other AI is available, Claude does the whole job alone.
+
+## Core rule
+
+Use another AI only for what it alone can do in this task: content on its own company's platform, a format Claude can't read, or a tool Claude doesn't have. If Claude can do it, Claude does it. Don't mix AIs just to have more of them.
+
+Test: "What does this AI reach that Claude can't?" If there is no clear answer, don't use it.
+
+Two exceptions: the user asks for a second opinion, or wants repeating work moved off Claude.
 
 ## My settings
 
@@ -24,7 +32,7 @@ Add one warning line and ask first when several AIs are a poor fit:
 - The answer is a matter of the user's taste. Offer two options and let them pick.
 - Each step depends on the one before, so the work can't be split.
 - The result can't be checked against a source or with code.
-- One AI would finish quickly.
+- Claude can do the whole job itself. Say so and do it.
 - Unchecked results are already piling up.
 
 Offer two choices: go with the suggestion, or use several AIs anyway. If they choose the second, do it and don't repeat the warning.
@@ -33,11 +41,11 @@ Offer two choices: go with the suggestion, or use several AIs anyway. If they ch
 
 Keep no fixed list; products change. Look on the web when a pick is needed.
 
-1. Search the last 30 days for models or agents suited to this job. For models, compare at least two public leaderboards. For agents, use recent comparisons and official pages.
-2. Prefer, in order: AIs the user already subscribes to, free AIs, then a new paid one. Suggest a new paid one only when the others can't do the job, with the reason and price in one line.
+1. Name the part Claude can't reach. Then search the last 30 days for the AI or agent that can, starting with the company that owns the platform. Confirm the ability on its official page.
+2. If several can do it, prefer, in order: AIs the user already subscribes to, free AIs, then a new paid one. Suggest a new paid one only when the others can't do the job, with the reason and price in one line.
 3. Check that a free AI works in the user's country and what its limits are. Split work to fit.
-4. Show one pick with a one-line reason. Show the wider table only if asked: up to five, best first, one per company, with strength, cost and date checked.
-5. If rankings disagree, say so. If there is no ranking, don't invent one.
+4. Show one pick and what only it can do here. Show the wider table only if asked: up to five, best first, one per company, with strength, cost and date checked.
+5. Use rankings only to choose between AIs that have the same ability. Compare at least two, say if they disagree, and don't invent one.
 6. Try a new AI on one item before giving it the rest.
 
 Skip the search for quick jobs, or if the same search was done this week.
