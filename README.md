@@ -4,11 +4,23 @@
 
 **Use another AI only when something clearly gets better.**
 
-- **Only it can do it.** For example, reading videos on its own platform.
+- **Only it can do it.** For example, reading what is on its own platform.
 - **It does it better.** Shown by a small test, not by its own claims.
 - **You need a different option.** A new angle for ideas and reviews.
 
 If none of these fits, Claude does the work. Mixing AIs for its own sake just adds checking.
+
+## Each AI reaches different sources
+
+| AI | What it draws on |
+|---|---|
+| Gemini | [Google Search, Google Maps, YouTube](https://support.google.com/gemini/answer/17094507) |
+| Meta AI | [Public posts on Instagram, Facebook and Threads](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/), a feature Meta is still rolling out, starting in the US |
+| Grok | [Public posts on X, and web search](https://help.x.com/en/using-x/about-grok) |
+| ChatGPT | [Outside search providers and content from partners](https://openai.com/index/introducing-chatgpt-search/) |
+| Claude | No platform of its own. It picks who gets the job and checks the answer |
+
+Taken from each company's own pages, December 2026. This is not a ranking.
 
 ## A real run
 
@@ -31,9 +43,9 @@ We also tried using Gemini for a plain web search of new winter drinks. Four of 
 ## What it does
 
 - **Suggests before it starts.** Goal, method and reason in three lines.
-- **Lets results decide.** No built-in list to go stale. When it isn't clear who is best, two or three AIs or agents get the same small item, and the winner gets the job.
+- **Lets results decide.** The skill lists sources, not who is best. When it isn't clear who is best, two or three AIs or agents get the same small item, and the winner gets the job.
 - **Ready for change.** AIs and agents are treated the same way. They get a goal and limits, not step-by-step instructions, and are tested again when their abilities change.
-- **Keeps facts honest.** Anything another AI says is a hint until checked against the original source, and saved results are opened again to make sure they are really there.
+- **Keeps facts honest.** Anything another AI says is a hint until checked against the original source, and saved results are opened again to make sure they are really there. Reviews are checked for ads, and social posts count as opinions, not facts.
 - **Fits you.** Three short questions on first use, all optional. You get a short settings block to paste into later chats; nothing is saved for you.
 
 ## Examples
@@ -45,7 +57,7 @@ We also tried using Gemini for a plain web search of new winter drinks. Four of 
 
 ## Install
 
-In Claude: open **Plugins > Add > Add marketplace** and enter `kaeales-collab/imdo-multi-ai`.
+In Claude: open **Plugins > Add > Add marketplace** and enter `kaeales-collab/imdo-multi-ai`. Use the Add button, not the search box.
 
 In Claude Code:
 
